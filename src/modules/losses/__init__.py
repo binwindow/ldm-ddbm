@@ -1,0 +1,1 @@
+from src.modules.losses.perceptual_loss import LPIPSWithDiscriminator
